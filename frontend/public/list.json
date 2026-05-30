@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "StoryBook One",
+    "title": "The Beginning of Dreams",
+    "price": 110,
+    "category": "paid",
+    "image": "book1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "StoryBook Two",
+    "title": "Journey Through Shadows",
+    "price": 0,
+    "category": "free",
+    "image": "book1.jpg"
+  },
+  {
+    "id": 3,
+    "name": "StoryBook Three",
+    "title": "Whispers of the Valley",
+    "price": 200,
+    "category": "paid",
+    "image": "book1.jpg"
+  },
+  {
+    "id": 4,
+    "name": "StoryBook Four",
+    "title": "Echoes of the Sea",
+    "price": 0,
+    "category": "free",
+    "image": "book1.jpg"
+  },
+  {
+    "id": 5,
+    "name": "StoryBook Five",
+    "title": "The Lost Chronicle",
+    "price": 220,
+    "category": "paid",
+    "image": "book1.jpg"
+  },
+  {
+    "id": 6,
+    "name": "StoryBook Six",
+    "title": "A Tale of Silent Stars",
+    "price": 50,
+    "category": "paid",
+    "image": "book1.jpg"
+  },
+  {
+    "id": 7,
+    "name": "StoryBook Seven",
+    "title": "Mystery of the Old Town",
+    "price": 0,
+    "category": "free",
+    "image": "book1.jpg"
+  },
+  {
+    "id": 8,
+    "name": "StoryBook Eight",
+    "title": "The Secret Garden Path",
+    "price": 900,
+    "category": "paid",
+    "image": "book1.jpg"
+  },
+  {
+    "id": 9,
+    "name": "StoryBook Nine",
+    "title": "Winds of Tomorrow",
+    "price": 0,
+    "category": "free",
+    "image": "book1.jpg"
+  },
+  {
+    "id": 10,
+    "name": "StoryBook Ten",
+    "title": "Legends Never Sleep",
+    "price": 100,
+    "category": "paid",
+    "image": "book1.jpg"
+  }
+]
